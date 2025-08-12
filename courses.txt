@@ -1,0 +1,63 @@
+Course Name: English 3
+Course Code: 123
+Instructor: Sakib
+Course Time: 10-12 AM
+Section: C
+Description: 
+
+Course Name: English 3
+Course Code: 123
+Instructor: Sakib
+Course Time: 10-12 AM
+Section: C
+Description: 
+
+Course Name: chemistry 3
+Course Code: 345
+Instructor: Tamim
+Course Time: 2-4 PM
+Section: D
+Description: 
+
+Course Name: Physics 3
+Course Code: 321
+Instructor: Tamim
+Course Time: 2-4 pm
+Section: B
+Description: 
+
+Course Name: 
+Course Code: 
+Instructor: 
+Course Time: 
+Section: A
+Description: 
+
+Course Name: 
+Course Code: 
+Instructor: 
+Course Time: 
+Section: A
+Description: 
+
+Course Name: 
+Course Code: 
+Instructor: 
+Course Time: 
+Section: A
+Description: 
+
+Course Name: 
+Course Code: 
+Instructor: 
+Course Time: 
+Section: A
+Description: 
+
+Course Name: phy2
+Course Code: 112
+Instructor: zdsd
+Course Time: 12-2
+Section: B
+Description: 
+
